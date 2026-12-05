@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <link rel="stylesheet" href="style.css">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -13,23 +14,20 @@
         <h1 id="title"
             title="هي لغة تم صنعها في 2025 من قبل الصديقان اياد و  ايوب واخذ الاسم من بداية لقب هذان الاخيران">mN.gD
         </h1>
-        <h1 id="chapeau">نرحب بكم في حلقة التحويل لل من.قد</h1>
+        <h1 id="chapeau"> نرحب بكم في اداة التحول لصيغة المنقد</h1>
     </header>
     <main>
         <form>
-
-            <section id="mnkd">
-                <label for="word">ادخل الكلمة المراد تحويلها:</label>
-                <input type="text" title="ادخل كلمتك" name="word" autofocus placeholder="ادخل كلمتك:" id="word">
-                <button id="submit" title="اضغط للتحول للمنقد">اضغط هنا للتحويل</button>
+                <label for="word">كلمتك الاصلية:</label>
+                <input type="text" title="اكتب الكلمة او الجملة هنا......" name="word" autofocus placeholder="كلمتك الاصلية..." id="word">
+                <button id="submit" title="التحويل"> التحويل</button>
                 <label for="reselt">النتيجة:</label>
-                <input type="text" title="نتيجة عملك" id="reselt" placeholder="كلمتك بال من.قد:" readonly>
-                <span id="copierBtn" title="اضغط لنسخ النتيجة">copy !</span>
-                <input type="reset" id="reset" value="اعادة">
-            </section>
-        </form>
-
-        <div id="copy-toast"></div>
+                <input type="text" title="نتيجة عملك" id="reselt" placeholder="كلمتك بال من.من.قد..." readonly>
+                <div id="btns">
+                <button id="copierBtn" title="اضغط لنسخ النتيجة">النسخ</button>
+                <input type="reset" id="reset" value="اعادة التعيين">
+                </div>
+            </form>
     </main>
     <script src="main.js"></script>
 </body>
