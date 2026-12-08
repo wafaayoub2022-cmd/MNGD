@@ -5,6 +5,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
     <meta charset="UTF-8">
     <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15/dist/gsap.min.js"></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MN.GD</title>
 </head>
@@ -18,16 +19,17 @@
     </header>
     <main>
         <form>
-                <label for="word">كلمتك الاصلية:</label>
-                <input type="text" title="اكتب الكلمة او الجملة هنا......" name="word" autofocus placeholder="كلمتك الاصلية..." id="word">
-                <button id="submit" title="التحويل"> التحويل</button>
-                <label for="reselt">النتيجة:</label>
-                <input type="text" title="نتيجة عملك" id="reselt" placeholder="كلمتك بال من.من.قد..." readonly>
-                <div id="btns">
+            <label for="word">كلمتك الاصلية:</label>
+            <input type="text" title="اكتب الكلمة او الجملة هنا......" name="word" autofocus
+                placeholder="كلمتك الاصلية..." id="word">
+            <button id="submit" title="التحويل"> التحويل</button>
+            <label for="reselt">النتيجة:</label>
+            <input type="text" title="نتيجة عملك" id="reselt" placeholder="كلمتك بال من.من.قد..." readonly>
+            <div id="btns">
                 <button id="copierBtn" title="اضغط لنسخ النتيجة">النسخ</button>
                 <input type="reset" id="reset" value="اعادة التعيين">
-                </div>
-            </form>
+            </div>
+        </form>
     </main>
     <script src="main.js"></script>
 </body>
